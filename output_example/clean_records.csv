@@ -1,0 +1,7 @@
+invoice_id,issue_date,vendor,currency,net_amount,tax_rate,total_amount,status,source_file
+INV-2026-101,2026-03-14,Nordic Cloud Hosting GmbH,EUR,1250.00,0.1900,1487.50,PAID,invoice_2026_101.pdf
+INV-2026-201,2026-03-18,Rhein Data Logistics AG,EUR,2400.00,0.1900,2856.00,PAID,vendor_export_messy.csv
+INV-2026-102,2026-03-19,Harbor Analytics LLC,USD,920.00,0.0000,920.00,OPEN,invoice_2026_102.pdf
+INV-2026-202,2026-03-22,Summit SaaS Analytics Inc.,USD,650.00,0.0000,650.00,PAID,vendor_export_messy.csv
+INV-2026-203,2026-03-27,Atelier Druck & Medien,EUR,890.50,0.0700,952.84,OPEN,vendor_export_messy.csv
+INV-2026-206,2026-04-02,Alpen Freight Services,EUR,1120.00,0.1900,1332.80,OVERDUE,vendor_export_messy.csv

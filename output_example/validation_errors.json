@@ -1,0 +1,71 @@
+{
+  "summary": {
+    "files_scanned": 4,
+    "valid_records": 6,
+    "quarantined_issues": 4,
+    "totals_by_currency": {
+      "EUR": "6629.14",
+      "USD": "1570.00"
+    }
+  },
+  "issues": [
+    {
+      "source_file": "invoice_2026_103_missing_total.pdf",
+      "location": "pdf",
+      "error_type": "VALIDATION_ERROR",
+      "message": "Missing required field(s): total_amount",
+      "raw_data": {
+        "invoice_id": "INV-2026-103",
+        "issue_date": "2026-03-21",
+        "vendor": "Incomplete Scan Logistics",
+        "currency": "EUR",
+        "net_amount": "410,00",
+        "tax_rate": "19%",
+        "status": "Open"
+      }
+    },
+    {
+      "source_file": "vendor_export_messy.csv",
+      "location": "row 6",
+      "error_type": "VALIDATION_ERROR",
+      "message": "Unrecognized date format: '32.13.2026'",
+      "raw_data": {
+        "invoice_id": "INV-2026-204",
+        "issue_date": "32.13.2026",
+        "vendor": "Broken Date Vendor",
+        "currency": "EUR",
+        "net_amount": "300,00",
+        "tax_rate": "19%",
+        "total_amount": "357,00",
+        "status": "Open"
+      }
+    },
+    {
+      "source_file": "vendor_export_messy.csv",
+      "location": "row 7",
+      "error_type": "VALIDATION_ERROR",
+      "message": "record: Value error, total_amount (620.00) does not match net_amount * (1 + tax_rate) (550.00)",
+      "raw_data": {
+        "invoice_id": "INV-2026-205",
+        "issue_date": "2026-03-29",
+        "vendor": "Math Mismatch Corp",
+        "currency": "USD",
+        "net_amount": "500.00",
+        "tax_rate": "10%",
+        "total_amount": "620.00",
+        "status": "Open"
+      }
+    },
+    {
+      "source_file": "vendor_export_messy.csv",
+      "location": "row 2",
+      "error_type": "DUPLICATE",
+      "message": "Duplicate invoice_id INV-2026-101 (already seen in invoice_2026_101.pdf)",
+      "raw_data": {
+        "invoice_id": "INV-2026-101",
+        "vendor": "Nordic Cloud Hosting GmbH",
+        "total_amount": "1487.50"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Invoice No;Date;Supplier;Currency;Net;VAT;Total;Status
+INV-2026-101;14.03.2026;Nordic Cloud Hosting GmbH;€;1.250,00;19%;1.487,50;Bezahlt
+INV-2026-201;18.03.2026;Rhein Data Logistics AG;EUR;2.400,00;19%;2.856,00;Bezahlt
+INV-2026-202;03/22/2026;Summit SaaS Analytics Inc.;$;650.00;0%;650.00;Paid
+INV-2026-203;2026-03-27;Atelier Druck & Medien;€;890,50;7%;952,84;Offen
+INV-2026-204;32.13.2026;Broken Date Vendor;EUR;300,00;19%;357,00;Open
+INV-2026-205;2026-03-29;Math Mismatch Corp;USD;500.00;10%;620.00;Open
+INV-2026-206;02.04.2026;Alpen Freight Services;EUR;1.120,00;19%;1.332,80;Überfällig
